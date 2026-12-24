@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "OldPC2Cloud Admin",
+    "slug": "oldpc2cloud-admin",
+    "scheme": "oldpc2cloud-admin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": true
+        }
+      ]
+    ],
+    "android": {
+      "package": "source.a043.oldpc2cloudadmin",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "ACCESS_WIFI_STATE",
+        "CHANGE_WIFI_MULTICAST_STATE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "source.a043.oldpc2cloudadmin",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "OldPC2Cloud Admin sucht Server in deinem lokalen Netzwerk.",
+        "NSBonjourServices": [
+          "_oldpc2cloud._tcp"
+        ]
+      }
+    }
+  }
+}
