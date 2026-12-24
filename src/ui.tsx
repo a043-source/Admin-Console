@@ -11,6 +11,7 @@ export const colors = {
   accentSoft: "#eef2ff",
   danger: "#d31e11",
   success: "#067647",
+  borders: "#e2e2e2",
 };
 
 export function Screen({ children }: PropsWithChildren) {
@@ -96,7 +97,7 @@ const styles = StyleSheet.create({
   subtitle: { color: colors.muted, fontSize: 15, lineHeight: 22 },
   card: { backgroundColor: colors.card, borderRadius: 14, borderColor: colors.border, borderWidth: 1, padding: 16, gap: 12 },
   button: { minHeight: 48, borderRadius: 10, paddingHorizontal: 16, alignItems: "center", justifyContent: "center", backgroundColor: colors.accent },
-  buttonSecondary: { backgroundColor: colors.accentSoft, borderColor: "#c7d2fe", borderWidth: 1 },
+  buttonSecondary: { backgroundColor: colors.accentSoft, borderColor: colors.borders, borderWidth: 1 },
   buttonDisabled: { opacity: 0.55 },
   buttonText: { color: "white", fontWeight: "700", fontSize: 15 },
   buttonTextSecondary: { color: colors.accent },
